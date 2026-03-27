@@ -1,5 +1,9 @@
 # OSX For Omarchy
 
+## 🎬 Video Demo
+
+[![Watch the video](https://img.youtube.com/vi/DrN2SCCslQk/0.jpg)](https://youtu.be/DrN2SCCslQk)
+
 Run macOS in a virtual machine on [Omarchy](https://omarchy.com) using QEMU/KVM and OpenCore.
 
 One script sets up everything - packages, KVM, OVMF firmware, OpenCore bootloader, macOS recovery download, virtual disk creation, Samba shared folders, USB passthrough, and a TUI manager. Supports multiple VMs with different macOS versions running side by side.
